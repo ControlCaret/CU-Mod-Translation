@@ -1,5 +1,5 @@
 {
-    "Comforts Unknown: Performance 0.1.5": "Comforts Unknown: Performance 0.1.5",
+    "Comforts Unknown: Performance 0.1.6": "Comforts Unknown: Performance 0.1.6",
 
     "Faster line of sight": "더 빠른 시야 처리",
     "When unchipped, the game redraws the darkness behind walls every frame. This mod only redraws when you move or something happens, while also doing it more efficiently.": "칩 없음 모드에서는 게임이 매 프레임마다 벽 뒤의 어둠을 다시 그립니다. 이 모드는 플레이어가 움직이거나 무언가 일어날 때만 어둠을 다시 그리며, 그 작업도 더 효율적으로 수행합니다.",
@@ -25,6 +25,8 @@
     "Whenever a block breaks or gets placed, the game sets all 4,096 tiles around it again. This mod only sets the tiles that actually changed.": "블록을 부수거나 설치할 때마다 게임은 주변 타일 4,096개를 모두 다시 설정합니다. 이 모드는 실제로 변경된 타일만 다시 설정합니다.",
     "Faster layer loading": "더 빠른 층 로딩",
     "When creating a new layer, all tiles in the world are reloaded 2-3 times. Each block in the chunk is also reloaded. This mod skips the unnecessary work to reduce loading time by about a second.": "새로운 층을 생성할 때 월드의 모든 타일을 2~3번 다시 불러오며, 청크 안의 각 블록도 다시 불러옵니다. 이 모드는 불필요한 작업을 생략하여 로딩 시간을 약 1초 정도 줄입니다.",
+    "Faster terrain generation": "더 빠른 지형 생성",
+    "When creating a new layer, the game works out the terrain one cell at a time on one CPU core. This mod works it out on your other cores at the same time, which reduces loading time by up to 3 seconds. The terrain comes out exactly the same.": "새로운 층을 생성할 때 게임은 CPU 코어 하나에서 지형을 한 칸씩 계산합니다. 이 모드는 다른 코어에서도 동시에 계산하여 로딩 시간을 최대 3초 줄입니다. 생성되는 지형은 완전히 동일합니다.",
     "Faster gravity crystals": "더 빠른 중력 왜곡 수정 처리",
     "Deeper down, crystals that pull or push look for everything around them every frame, which is slow. This mod skips that search while nothing that can move is close enough, because the crystal would only find things that can't move, and it leaves those alone.": "깊은 층에서 물체를 끌어당기거나 밀어내는 수정은 매 프레임마다 주변의 모든 것을 탐색하므로 처리 속도가 느립니다. 이 모드는 움직일 수 있는 것이 충분히 가까이 있지 않으면 이 탐색을 생략합니다. 이때 수정이 찾을 수 있는 것은 움직일 수 없는 것뿐이며, 수정은 그런 것에 영향을 주지 않기 때문입니다.",
     "Faster light drawing": "더 빠른 조명 그리기",
