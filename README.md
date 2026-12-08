@@ -7,7 +7,7 @@ Casualties: Unknown의 모드 한국어 번역을 모아 둔 저장소입니다.
 | 모드 | 버전 | 번역 파일 |
 | --- | --- | --- |
 | [QoL Unknown](https://github.com/jimmyking9999999/QoL-Unknown) | v1.1.6 | [KR-QoL.Unknown.json](https://github.com/ControlCaret/CU-Mod-Translation/blob/main/KR-QoL.Unknown.json) |
-| [Comforts Unknown - Performance](http://www.nexusmods.com/scavprototype/mods/925) | v0.1.5 | [KR-ComfortsUnknown.Performance.json](https://github.com/ControlCaret/CU-Mod-Translation/blob/main/KR-ComfortsUnknown.Performance.json) |
+| [Comforts Unknown - Performance](http://www.nexusmods.com/scavprototype/mods/925) | v0.1.8 | [KR-ComfortsUnknown.Performance.json](https://github.com/ControlCaret/CU-Mod-Translation/blob/main/KR-ComfortsUnknown.Performance.json) |
 
 ## 적용 방법
 
