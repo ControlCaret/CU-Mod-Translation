@@ -8,7 +8,10 @@
     "Bulk Crafting": "일괄 제작",
     "Adds bulk crafting and automatic crafting of intermediaries": "일괄 제작과 중간 재료 자동 제작 기능을 추가합니다.",
     "Crafting Preview": "제작 미리보기",
+
     "Enhances crafting preview and allows recipe lookup on click": "제작 미리보기를 개선하고, 클릭하여 제작법을 확인할 수 있게 합니다.",
+    "Ctrl Item Labels": "Ctrl 물건 이름 표시",
+    "Keeps the Ctrl-held item labels steady and shows up to 64 nearby items instead of 16.": "Ctrl 키를 누르는 동안 물건 이름 표시를 고정하고, 주변 물건을 16개 대신 최대 64개까지 표시합니다.",
     "Container Stacking": "보관함 내 물건 겹치기",
     "Groups duplicate items in containers. Hover to expand.": "보관함 안의 같은 물건을 묶어 표시합니다. 마우스를 올리면 펼쳐집니다.",
     "Sort Button": "정렬 버튼",
@@ -18,7 +21,10 @@
     "Inventory Keybinds": "인벤토리 단축키",
     "Adds additional interactions with the Shift/Interaction key": "Shift/상호작용 키를 통한 추가 상호작용을 제공합니다.",
     "Water Physics": "물 물리 효과",
+
     "1.5-tile water no longer pushes you.": "1.5칸 깊이의 물에서 더 이상 밀려나지 않습니다.",
+    "Layer Modifiers": "층 모디파이어",
+    "Enables/disables layer modifier adjustments.": "층 모디파이어 조정을 활성화하거나 비활성화합니다.",
     "Audio Safety": "청각 보호",
     "Reduces loud and high-pitched sounds.": "큰 소리와 높은 음의 소리를 줄입니다.",
     "Save Menu": "저장 메뉴",
@@ -34,6 +40,8 @@
     "<color=#FFEA00>Line of Sight Fix</color>": "<color=#FFEA00>시야 수정</color>",
     "<color=#FFEA00>Bulk Crafting</color>": "<color=#FFEA00>일괄 제작</color>",
     "<color=#FFEA00>Crafting Preview</color>": "<color=#FFEA00>제작 미리보기</color>",
+    "<color=#FFEA00>Ctrl Item Labels</color>": "<color=#FFEA00>Ctrl 물건 이름 표시</color>",
+    "<color=#FFEA00>Layer Modifiers</color>": "<color=#FFEA00>층 모디파이어</color>",
     "<color=#FFEA00>Container Stacking</color>": "<color=#FFEA00>보관함 내 물건 겹치기</color>",
     "<color=#FFEA00>Sort Button</color>": "<color=#FFEA00>정렬 버튼</color>",
     "<color=#FFEA00>Quick Stash</color>": "<color=#FFEA00>빠른 보관</color>",
@@ -63,8 +71,12 @@
     "Select...": "선택...",
     "Play": "재생",
 
+    "Discord Presence": "디스코드 활동 상태",
+    "Edit Discord Rich Presence templates for details, state, and image tooltips.": "디스코드 Rich Presence의 세부 정보, 상태, 이미지 툴팁 템플릿을 편집합니다.",
     "Pause on application unfocus": "게임 창이 비활성화되면 일시 정지",
     "Pauses the game when the application loses focus.": "게임 창이 비활성화되면 게임을 일시 정지합니다.",
+    "Pause time in crafting menu/cutscenes": "제작 메뉴/컷신 중 시간 정지",
+    "Freezes game time while the crafting menu is open or a cutscene is playing. Singleplayer only.": "제작 메뉴가 열려 있거나 컷신이 재생되는 동안 게임 시간을 멈춥니다. 싱글플레이 전용.",
     "V6 Titanium Generation": "V6 버전 티타늄 생성",
     "Makes Ilmenite generate in earlier layers, similar to V6.": "V6 버전과 비슷하게 더 이른 층에서 티타늄철석이 생성되도록 합니다.",
     "Real-time Nano-tech scanner": "실시간 나노테크 스캐너",
@@ -75,6 +87,9 @@
     "Instantly returns to the main menu on exit without playing the exit animation.": "종료 시 종료 애니메이션을 재생하지 않고 즉시 메인 메뉴로 돌아갑니다.",
     "Autosave on exit": "종료 시 자동 저장",
     "Updates the autosave slot when using save-and-exit.": "저장 후 종료할 때 자동 저장 슬롯을 갱신합니다.",
+
+    "In-depth Autosaving": "월드 전체 자동 저장",
+    "Autosaves save the full world state. Enabling this may cause stutters for lower end devices. Experimental.": "자동 저장 시 월드의 전체 상태를 저장합니다. 활성화하면 저사양 기기에서 끊김이 발생할 수 있습니다. 실험적인 기능입니다.",
     "Delete autosave on death": "사망 시 자동 저장 삭제",
     "Deletes the autosave slot once the death screen is reached.": "사망 화면이 표시되면 자동 저장 슬롯을 삭제합니다.",
     "Disable radline": "방사선 라인 비활성화",
@@ -87,6 +102,9 @@
     "Allows achievements to keep unlocking after using console/cheat commands, instead of disabling them for the rest of the session.": "콘솔/치트 명령어를 사용해도 해당 세션의 남은 시간 동안 도전 과제를 비활성화하지 않고 계속 달성할 수 있도록 합니다.",
     "Faster minigames": "빠른 미니게임",
     "Makes lockpicking faster and shortens keypad codes to 5-9 digits.": "자물쇠 따기를 더 빠르게 하고 키패드 암호를 5~9자리로 줄입니다.",
+
+    "Log nondescript can contents": "정체불명의 캔 내용물 기록",
+    "Prints the nondescript can's liquids and their intensity to the console when you drink from it.": "정체불명의 캔을 마시면 들어 있는 액체와 각 액체의 효과 강도를 콘솔에 출력합니다.",
     "Skill point allocation": "시작 능력치 조정",
     "Enables the QoL skill allocation adjustments for starting stats.": "QoL의 시작 능력치 조정 기능을 활성화합니다.",
     "Use best tool by efficiency": "효율이 가장 높은 도구 사용",
@@ -152,11 +170,16 @@
     "(Installed)": "(설치됨)",
 
     "Search...": "검색...",
+    "No settings in this tab match.": "이 탭에 검색 조건과 일치하는 설정이 없습니다.",
+
     "Mods": "모드",
     "Close Game": "게임 종료",
     "Enabled": "활성화됨",
     "Disabled": "비활성화됨",
     "Open Nexus": "Nexus 열기",
+
+    "Closes the game and applies any queued mod toggles. Relaunch to load the new set.": "게임을 종료하고 대기 중인 모드 활성화/비활성화 변경 사항을 적용합니다. 다시 실행하면 변경된 모드 구성을 불러옵니다.",
+    "Matched mods to the server's list": "모드 구성을 서버의 목록에 맞췄습니다",
 
     "Mod Presets {0}": "모드 프리셋 {0}",
     "Mod Presets 1": "모드 프리셋 1",
@@ -169,11 +192,11 @@
     "Layer chunks (height)": "층 청크 수 (세로)",
     "Default ({0})": "기본값 ({0})",
     "Default (16)": "기본값 (16)",
-    "Number of 64-tile chunks per layer for this run. Leave empty for the normal world size. Clamped to {0}-{1}x normal.": "이번 탐사에서 층마다 사용할 64칸 단위 청크의 수입니다. 비워 두면 기본 월드 크기를 사용합니다. 기본 크기의 {0}~{1}배 범위로 제한됩니다.",
-    "Number of 64-tile chunks per layer for this run. Leave empty for the normal world size. Clamped to 4-4x normal.": "이번 탐사에서 층마다 사용할 64칸 단위 청크의 수입니다. 비워 두면 기본 월드 크기를 사용합니다. 기본 크기의 4~4배 범위로 제한됩니다.",
+    "Number of 64-tile chunks per layer for this run. Leave empty for the normal world size. Clamped to {0}-{1}x normal.": "이번 탐험에서 층마다 사용할 64칸 단위 청크의 수입니다. 비워 두면 기본 월드 크기를 사용합니다. 기본 크기의 {0}~{1}배 범위로 제한됩니다.",
+    "Number of 64-tile chunks per layer for this run. Leave empty for the normal world size. Clamped to 4-4x normal.": "이번 탐험에서 층마다 사용할 64칸 단위 청크의 수입니다. 비워 두면 기본 월드 크기를 사용합니다. 기본 크기의 4~4배 범위로 제한됩니다.",
 
     "Quickstart": "빠른 시작",
-    "Starts a new run on the chosen layer, with weighted random equipment and experience scaled to the depth.": "선택한 층에서 새 탐사를 시작합니다. 장비는 가중치를 적용해 무작위로 지급하며, 경험치는 깊이에 맞춰 조정됩니다.",
+    "Starts a new run on the chosen layer, with weighted random equipment and experience scaled to the depth.": "선택한 층에서 새 탐험을 시작합니다. 장비는 가중치를 적용해 무작위로 지급하며, 경험치는 깊이에 맞춰 조정됩니다.",
     "1. Gravel lands": "1. 자갈밭",
     "2. Deeper gravel lands": "2. 깊은 자갈밭",
     "3. Dried desert": "3. 건조한 사막",
@@ -188,6 +211,9 @@
 
     "Sort": "정렬",
     "Packs loose items into the lightest containers. Hold Shift to also sort hands and mouth.": "보관함 밖의 물건을 가장 가벼운 보관함에 넣습니다. Shift 키를 누르면 손과 입에 있는 물건도 함께 정렬합니다.",
+
+    "Hide Visibility": "외형 숨기기",
+    "Hidden items will not show on the player character when worn on the body.": "숨긴 물건은 몸에 착용해도 플레이어 캐릭터의 외형에 표시되지 않습니다.",
 
     "Crafting": "제작",
     "Crafting {0}x": "제작 x{0}",
@@ -210,6 +236,18 @@
     "Confirm?": "확인하시겠습니까?",
     "Click again to confirm save.": "다시 클릭하면 저장을 확정합니다.",
     "Click to activate mods.": "클릭하면 모드를 활성화합니다.",
+
+    "Continue Together run": "Together 탐험 이어하기",
+    "Resume the multiplayer run Casualties: Together last saved.": "Casualties: Together에서 마지막으로 저장한 멀티플레이 탐험을 이어갑니다.",
+    "Resume the multiplayer run Casualties: Together last saved.\n\nHost a lobby first.": "Casualties: Together에서 마지막으로 저장한 멀티플레이 탐험을 이어갑니다.\n\n먼저 로비를 개설하세요.",
+    "Continue vanilla run": "기본 게임 탐험 이어하기",
+    "Resume the run the game itself last saved.": "게임 자체에서 마지막으로 저장한 탐험을 이어갑니다.",
+    "Return to the run settings.": "탐험 설정으로 돌아갑니다.",
+    "Seed": "시드",
+    "Start a deterministic seeded run": "지정한 시드로 탐험을 시작합니다",
+    "No expedition data in Slot {0}.": "슬롯 {0}에 탐험 데이터가 없습니다.",
+    "Disable multiplayer before loading QoL saves.": "QoL 저장을 불러오기 전에 멀티플레이를 비활성화하세요.",
+    "Host is loading a save. Please rejoin after the load finishes.": "호스트가 저장을 불러오는 중입니다. 불러오기가 끝나면 다시 접속하세요.",
 
     "There's really no hard limit to how long these pause menu names can be and to be quite honest I'm rather curious to see how far we can go. Adolphus W. Green (1844–1917) started as the Principal of the Groton School in 1864. By 1865, he became second assistant librarian - oh wait nevermind there' a limit.": "이 일시 정지 메뉴 문구의 길이에는 딱히 제한이 없고, 솔직히 어디까지 길게 쓸 수 있는지 꽤 궁금하네. 아돌푸스 W. 그린(1844–1917)은 1864년에 그로튼 학교의 교장으로 일을 시작했어. 1865년에는 제2보조 사서가 되었는데… 아, 잠깐. 제한이 있네.",
     "Everything will be okay.": "다 괜찮아질 거야.",
