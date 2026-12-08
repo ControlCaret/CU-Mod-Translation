@@ -153,8 +153,8 @@
 
     "Stack Liquid Containers": "액체 보관함 겹치기",
     "Groups same-type bottles and canteens into a single container slot even when their fill levels differ. Hover the stack to reveal each container.": "같은 종류의 병과 수통을 내용물의 양이 달라도 하나의 보관함 칸에 묶어 표시합니다. 묶음에 마우스를 올리면 각 보관함이 표시됩니다.",
-    "Hold Key to Expand Stacks": "키를 누르고 있는 동안 묶음 펼치기",
-    "Adds a checkbox and a keybind. With the checkbox on, a stack only opens while you hold that key instead of on plain hover.": "체크박스와 단축키를 추가합니다. 체크하면 마우스를 올리는 것만으로는 묶음이 펼쳐지지 않고, 해당 키를 누르고 있는 동안에만 펼쳐집니다.",
+    "__Hold Key to Expand Stacks": "키를 누르고 있는 동안 묶음 펼치기",
+    "Adds a checkbox and a keybind. With the checkbox on, a stack only opens while you hold that key instead of on plain hover.": "키를 누르고 있는 동안 묶음 펼치기\n체크박스와 단축키를 추가합니다. 체크하면 마우스를 올리는 것만으로는 묶음이 펼쳐지지 않고, 해당 키를 누르고 있는 동안에만 펼쳐집니다.",
 
     "Quickly move the item under the cursor into an available inventory slot, wearable slot, or carried container.": "커서 아래의 물건을 사용 가능한 인벤토리 칸, 착용 칸 또는 소지 중인 보관함으로 빠르게 옮깁니다.",
     "Inventory Interaction Modifier": "인벤토리 상호작용 보조키",

@@ -1,5 +1,4 @@
 {
-    "Comforts Unknown: Performance 0.1.6": "Comforts Unknown: Performance 0.1.6",
     "Comforts Unknown: Performance 0.1.8": "Comforts Unknown: Performance 0.1.8",
 
     "Faster line of sight": "더 빠른 시야 처리",
@@ -77,7 +76,7 @@
     "_Performance overlay": "성능 오버레이",
     "A detailed, customizable stats screen, kind of like Minecraft's F3. Shows your FPS, graphs of recent frames, how often the game cleans up memory, and which options are on.": "마인크래프트의 F3 화면과 비슷한, 세부 정보를 표시하고 사용자 지정이 가능한 통계 화면입니다. FPS, 최근 프레임 그래프, 게임의 메모리 정리 빈도, 켜져 있는 옵션을 표시합니다.",
     "__Customize performance overlay": "성능 오버레이 사용자 지정",
-    "Choose what the performance overlay shows, its size and where it sits. The overlay appears next to the menu and changes as you go.": "성능 오버레이에 표시할 내용과 크기, 위치를 선택합니다. 오버레이는 메뉴 옆에 나타나며, 설정을 조정하는 대로 바뀝니다.",
+    "Choose what the performance overlay shows, its size and where it sits. The overlay appears next to the menu and changes as you go.": "성능 오버레이 사용자 지정\n성능 오버레이에 표시할 내용과 크기, 위치를 선택합니다. 오버레이는 메뉴 옆에 나타나며, 설정을 조정하는 대로 바뀝니다.",
     "__Customize": "사용자 지정",
     "FPS counter": "FPS 표시기",
     "Show FPS, simple as that!": "FPS를 표시합니다. 그게 전부입니다!",
